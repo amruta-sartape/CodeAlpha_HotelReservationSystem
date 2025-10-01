@@ -1,0 +1,6 @@
+101|STANDARD|true
+102|STANDARD|true
+201|DELUXE|false
+202|DELUXE|true
+301|SUITE|true
+302|SUITE|true
